@@ -1,0 +1,306 @@
+/* pages/list/list.wxss */
+
+@font-face {
+  font-family: 'iconfont';
+  src: url('data:application/x-font-woff2;charset=utf-8;base64,...'); /* 这里需要您的字体文件 base64 编码 */
+}
+
+.iconfont {
+  font-family: "iconfont" !important;
+  font-size: 16px;
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.hr {
+ 
+    border: 1px solid #ddbcbc;
+   
+    width: 100%;
+   
+    opacity: 0.6;
+   
+  }
+   
+  /*输入框样式*/
+   
+  input {
+   
+    margin: 15rpx 32rpx;
+   
+    border: 1px solid #FF9C35;
+   
+    border-radius: 50rpx;
+   
+    text-align: center;
+   
+    font-size: 32rpx;
+   
+  }
+   
+  /*布局样式*/
+   
+  .content {
+   
+    display: flex;
+   
+    flex-direction: row;
+   
+  }
+   
+  /*大框架*/
+  .shopping {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    background-color: #fff;
+    color: 	#808080;
+  }
+  /*左侧栏主盒子*/
+  .nav_left{
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: inline-block;
+    width: 25%;
+    height: 100%;
+    /*主盒子设置背景色为灰色*/
+    background: #ffffff;
+    text-align: center;
+  }
+  .nav_left .nav_left_items{
+    height: 30px;
+    line-height: 30px;
+    padding: 6px 0;
+    border-bottom: 1px solid #dedede;
+    font-size: 14px;
+  }
+  .nav_right{
+    /*右侧盒子使用了绝对定位*/
+    position: absolute;
+    top: 0;
+    right: 0;
+    flex: 1;
+    width: 75%;
+    height: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    background: #fff;
+  }
+  .nav{
+    display: flex;
+    padding: 40rpx;
+  }
+  .nav_right_textandprice{
+    display: flex;
+    flex-direction: column;
+    padding-left: 20rpx;
+    position: relative;
+  }
+  .nav_right_price{
+    color: #FF9C35;
+    position: absolute;
+    bottom: 20rpx;
+  }
+  .active-tag{
+    background-color:	white;
+    color: #FF9C35;
+    border-left: 5px solid #FF9C35;
+    border-radius: 5px;
+  }
+  
+  
+  
+  
+  .operate-bar{
+    z-index: 1001; 
+    position: absolute;
+    bottom: 0px;
+    height:55px;
+    width:100%;
+    display: flex;
+  }
+  .gouwuche{
+    width:75%;
+    background:#353535;
+    height: 100%; 
+    
+  }
+  .gouwuche-icon{
+    font-size:40px;
+    color:#87888E;
+    margin-left:10px;
+     position: relative;
+  }
+  .number-msg{
+    padding: 1px 7px;
+    border-radius:50%;
+    background:#FF9C35;
+    color:white;
+    font-size:14px;
+    position: absolute;
+    text-align: center;
+    top:0px;
+    right:-5px;
+  }
+  
+  .gouwuche-price{
+    color:#A9A9A9;
+    display:flex;
+    align-items: center;
+    margin-left:10px;
+    font-size:15px
+  }
+  .submit-btn{
+    height:100%;
+    background:#F7F7F7;
+    width:25%;
+    display:flex;
+  }
+  .submit-btn-label{
+    color:#A9A9A9;
+    font-size:15px;
+    margin:auto;
+  }
+  
+  .drawer_screen {  
+    width: 100%;  
+    height: 100%;  
+    position: fixed;  
+    top: 0;  
+    left: 0;  
+    z-index: 1000;  
+    background: #000;  
+    opacity: 0.5;  
+    overflow: hidden;  
+  }  
+    
+  .drawer_box_ad { 
+    margin-left: 7%; 
+    width: 86%; 
+    overflow: hidden;  
+    position: fixed;  
+    top: 15%; 
+    z-index: 1001;  
+    background: #FFFFFF;  
+    border-radius: 4px;
+  } 
+  .cartlist-float{  
+    width: 100%; 
+    overflow: hidden;  
+    position: fixed;   
+    z-index: 1001;
+    bottom: 55px;
+    max-height: 250px;  
+  } 
+  
+  
+  .drawer_content_ad {  
+    height: 289px;
+    width: 100%;
+    padding: 10px;
+  }
+  
+  .select-line-nav{
+    font-size:12px;
+    margin-left:5px;
+    margin-top:10px;
+    color:#ABABAB;
+  }
+  
+  .select-tab{
+    padding:5px 7px;
+    border:1px solid #ABABAB;
+    font-size:12px;
+    border-radius:5px;
+    margin:5px;
+    color:#ABABAB;
+    z-index:1002;
+  }
+  .select-active{
+    color:#FF9C35;
+    border:1px solid #FF9C35;
+  }
+  .select-price{
+    font-size:14px;
+    color:#FF9C35;
+    margin-top:20px;
+    display:flex;
+    align-items: center;
+    margin-left:10px;
+  }
+  .btn-putIn{
+    height:40px;
+    width:100px;
+    font-size:14px;
+    background:#FF9C35;
+    color:white;
+    margin-right:20px;
+  }
+  
+  
+  .activity-color{
+    color:#FF9C35;
+  }
+  .color-white{
+    color:white;
+  }
+  .activity-color-bg{
+    background:#FF9C35;
+  }
+  
+  .label-cart-bar{
+    color:#878787;
+    font-size:12px;
+    border-left:4px solid #FF9C35;
+    margin-left: 20px;
+  }
+  .icon-clear{
+      color:#878787;
+      float: right;
+      margin-right: 10px;
+  }
+  .label-clear{
+      color:#878787;
+      font-size: 12px;
+  }
+  .cart-list-box{
+    background:#FFFFFF;
+    display:flex;
+    font-size:13px;
+  }
+  .list-info{
+    width:50%;
+    padding:5px 15px;
+  }
+  .list-info-size{
+    font-size:10px;
+    color:#B1B1B1;
+  }
+  .icon-li-circle{
+    margin-left:15px;
+    font-size:20px
+  }
+  .font20{
+    font-size:20px
+  }
+  .cart-scroll-list{
+    height:450rpx;
+    max-height: 250px;
+    overflow-y: scroll;
+  }
+  .cut-bar{
+    height:20px; 
+    position: fixed;
+    bottom:55px;
+    background:#ffffff;
+    width:100%;
+    color:#FFF7EC;
+    font-size:12px;
+    text-align:center;
+  }
+ 
+  
+  
+  

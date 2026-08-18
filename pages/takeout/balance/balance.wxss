@@ -1,0 +1,124 @@
+.container {
+  min-height: 100vh;
+  background: #f8f8f8;
+  padding-bottom: 100rpx;
+}
+
+.address-section,
+.order-section,
+.fee-section {
+  background: #fff;
+  margin-bottom: 20rpx;
+  padding: 30rpx;
+}
+
+.section-title {
+  font-size: 28rpx;
+  color: #333;
+  margin-bottom: 20rpx;
+}
+
+.address-content {
+  font-size: 28rpx;
+}
+
+.name-phone {
+  margin-bottom: 10rpx;
+}
+
+.name {
+  margin-right: 20rpx;
+}
+
+.phone {
+  color: #666;
+}
+
+.address-detail {
+  color: #333;
+  line-height: 1.4;
+}
+
+.product-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 20rpx 0;
+  border-bottom: 1rpx solid #eee;
+}
+
+.product-info {
+  flex: 1;
+}
+
+.product-name {
+  font-size: 28rpx;
+  color: #333;
+}
+
+.product-spec {
+  font-size: 24rpx;
+  color: #999;
+  margin-top: 6rpx;
+}
+
+.product-price {
+  text-align: right;
+}
+
+.quantity {
+  font-size: 24rpx;
+  color: #999;
+  margin-right: 10rpx;
+}
+
+.price {
+  font-size: 28rpx;
+  color: #333;
+}
+
+.fee-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10rpx;
+  font-size: 28rpx;
+}
+
+.cut {
+  color: #ff6b6b;
+}
+
+.bottom-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 100rpx;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  padding: 0 30rpx;
+  border-top: 1rpx solid #eee;
+}
+
+.total-amount {
+  flex: 1;
+  font-size: 28rpx;
+}
+
+.amount {
+  color: #ff6b6b;
+  font-size: 36rpx;
+  font-weight: bold;
+}
+
+.submit-btn {
+  width: 200rpx;
+  height: 80rpx;
+  background: #ff6b6b;
+  color: #fff;
+  font-size: 28rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 40rpx;
+} 

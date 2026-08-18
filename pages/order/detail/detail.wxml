@@ -1,0 +1,33 @@
+<!--pages/order/detail/detail.wxml-->
+<view class="container">
+  <!-- 顶部标题 -->
+  <view class="header">
+    <view class="title">订单详情</view>
+  </view>
+
+  <!-- 取餐信息区域 -->
+  <view class="pickup-section">
+    <view class="pickup-title">取餐号</view>
+    <view class="pickup-number">{{orderNo}}</view>
+    <view class="pickup-status">{{status}}</view>
+    <view class="pickup-desc">{{statusDesc}}</view>
+  </view>
+
+  <!-- 订单信息区域 -->
+  <view class="order-info">
+    <view class="info-title">订单信息</view>
+    <view class="info-item">
+      <text>订单号码</text>
+      <text>{{orderInfo.orderNo}}</text>
+    </view>
+    <view class="info-item">
+      <text>订单时间</text>
+      <text>{{orderInfo.createTime}}</text>
+    </view>
+  </view>
+
+  <!-- 底部提示 -->
+  <view class="bottom-tip">
+    请凭此画面至取餐柜台领取饮料
+  </view>
+</view>

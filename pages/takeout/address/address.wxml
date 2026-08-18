@@ -1,0 +1,48 @@
+<view class="container">
+  <!-- 联系人信息 -->
+  <view class="section">
+    <view class="input-item">
+      <text class="label">联系人</text>
+      <input 
+        placeholder="请输入姓名" 
+        value="{{address.name}}"
+        data-field="name"
+        bindinput="onInput"
+      />
+    </view>
+    <view class="input-item">
+      <text class="label">手机号码</text>
+      <input 
+        type="number"
+        placeholder="请输入手机号" 
+        value="{{address.phone}}"
+        data-field="phone"
+        bindinput="onInput"
+      />
+    </view>
+  </view>
+
+  <!-- 地址信息 -->
+  <view class="section">
+    <view class="location-picker" bindtap="chooseLocation">
+      <text class="label">收货地址</text>
+      <view class="location-info">
+        <text wx:if="{{address.location}}">{{address.location}}</text>
+        <text wx:else class="placeholder">点击选择收货地址</text>
+        <text class="arrow">></text>
+      </view>
+    </view>
+    <view class="input-item">
+      <text class="label">详细地址</text>
+      <input 
+        placeholder="请输入门牌号等详细信息" 
+        value="{{address.detail}}"
+        data-field="detail"
+        bindinput="onInput"
+      />
+    </view>
+  </view>
+
+  <!-- 保存按钮 -->
+  <view class="save-btn" bindtap="saveAddress">保存</view>
+</view> 

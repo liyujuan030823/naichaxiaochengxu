@@ -1,0 +1,183 @@
+/**index.wxss**/
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #f5f5f5;
+}
+.slide-image{
+    width:100%;
+    height:300rpx;
+  }
+  .btn_op1{
+    text-align: center;
+    font-size:14px;
+    color:#FF9C35;
+    padding: 5px 20px;
+    border:1px solid #FF9C35;
+    border-radius: 25px;
+    width: 100px;
+    z-index: 10;
+  }
+  .btn_op2{
+    text-align: center;
+    font-size:14px;
+    color:#B6D9A9;
+    padding: 5px 20px;
+    border:1px solid #B6D9A9;
+    border-radius: 25px;
+    width: 100px;
+  }
+  .btn-bar{
+    display: flex;
+    margin-top:20px;
+  }
+  .btn-block{
+    width: 50%;
+    display: flex;
+    justify-content:center;
+  }
+  .ad-box{
+    margin-top:30px;
+    width: 100%;
+   text-align: center;
+  }
+  .image_ad{
+    width: 95%;
+    height:370rpx;
+  }
+  .scroll-box{
+    display:flex;
+    white-space: nowrap;
+    width:95%
+  }
+  .bottom-box{
+    margin-top:40rpx;
+    display: flex;
+    justify-content:center;
+  }
+  .bottom-image{
+    width:300rpx;
+    height:300rpx
+  }
+  .slide-inline-box{
+    display:inline-block;
+    margin-right:10px;
+  }
+  .button-container {
+    display: flex;
+    justify-content: space-around;
+    margin: 20rpx 0;
+  }
+  .self-pick-up-btn,
+  .take-out-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 45%;
+  }
+  .self-pick-up-btn image,
+  .take-out-btn image {
+    width: 200rpx;
+    height: 200rpx;
+  }
+  .self-pick-up-btn text,
+  .take-out-btn text {
+    margin-top: 10rpx;
+    font-size: 28rpx;
+    color: #333;
+  }
+  
+/* 顶部轮播图卡片样式 */
+.swiper-card {
+  margin: 30rpx 20rpx 0 20rpx;
+  border-radius: 24rpx;
+  overflow: hidden;
+  box-shadow: 0 4rpx 24rpx 0 rgba(0,0,0,0.08);
+}
+.slide-image {
+  width: 100%;
+  height: 300rpx;
+  border-radius: 24rpx;
+}
+
+/* 操作按钮卡片样式 */
+.button-card {
+  margin: 30rpx 20rpx 0 20rpx;
+  background: #fff;
+  border-radius: 24rpx;
+  box-shadow: 0 4rpx 24rpx 0 rgba(0,0,0,0.08);
+  padding: 30rpx 0 10rpx 0;
+}
+.button-container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.self-pick-up-btn,
+.take-out-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 45%;
+  padding: 20rpx 0;
+  border-radius: 18rpx;
+  transition: box-shadow 0.2s;
+}
+.self-pick-up-btn:active,
+.take-out-btn:active {
+  box-shadow: 0 2rpx 12rpx 0 rgba(255,156,53,0.12);
+  background: #fff7f0;
+}
+.self-pick-up-btn image,
+.take-out-btn image {
+  width: 180rpx;
+  height: 180rpx;
+  border-radius: 18rpx;
+  box-shadow: 0 2rpx 8rpx 0 rgba(0,0,0,0.04);
+}
+.self-pick-up-btn text,
+.take-out-btn text {
+  margin-top: 16rpx;
+  font-size: 30rpx;
+  color: #333;
+  font-weight: 500;
+}
+
+/* 广告卡片样式 */
+.ad-card {
+  margin: 30rpx 20rpx 0 20rpx;
+  border-radius: 24rpx;
+  box-shadow: 0 4rpx 24rpx 0 rgba(0,0,0,0.08);
+  overflow: hidden;
+}
+.image_ad {
+  width: 100%;
+  height: 370rpx;
+  border-radius: 24rpx;
+}
+
+/* 底部横滑图片卡片样式 */
+.bottom-image-card {
+  border-radius: 18rpx;
+  box-shadow: 0 2rpx 8rpx 0 rgba(0,0,0,0.04);
+}
+.bottom-box {
+  margin-top: 40rpx;
+  display: flex;
+  justify-content: center;
+}
+.scroll-box {
+  display: flex;
+  white-space: nowrap;
+  width: 95%;
+}
+.slide-inline-box {
+  display: inline-block;
+  margin-right: 20rpx;
+}
+.bottom-image {
+  width: 300rpx;
+  height: 300rpx;
+}
+  

@@ -1,0 +1,376 @@
+.top-mode{
+    background: #FF9C35;
+    height:400rpx;
+    display: block;
+  }
+  .userinfo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .userinfo-avatar {
+    width: 128rpx;
+    height: 128rpx;
+    margin: 20rpx;
+    border-radius: 50%;
+  }
+  
+  .userinfo-nickname {
+    color: #aaa;
+  }
+  
+  .usermotto {
+    margin-top: 200px;
+  }
+  .card-info{
+    width: 80%;
+    height:180rpx;
+    box-shadow: 0.5px 0.5px 0.5px 0.5px rgba(255, 156, 53, 10);
+    z-index: 1000;
+    background: white;
+    padding: 10px;
+  }
+  .card-box{
+    margin-top:-20px;
+  }
+  .center-wrapper {
+    display: flex;
+    justify-content: center; /* 水平居中 */
+    align-items: center; /* 垂直居中 */
+  }
+  .footer-container {
+    position: fixed;
+    bottom: 20px; /* 距离底部的距离 */
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  /* 优化卡片和内容的间距 */
+  .card-box {
+    margin-top: -20px;
+    display: flex;
+    justify-content: center;
+  }
+  
+  .center-wrapper {
+    width: 90%; /* 调整卡片宽度 */
+  }
+  .container {
+    min-height: 100vh;
+    background: #f7f7f7;
+    padding: 0 0 40rpx 0; /* 修改底部内边距 */
+  }
+
+  .user-info-box {
+    width: 100%;
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40rpx 0;
+    margin-bottom: 20rpx;
+  }
+
+  .avatar-img {
+    width: 160rpx;
+    height: 160rpx;
+    border-radius: 50%;
+    margin-bottom: 30rpx;
+  }
+
+  .wx-user-text {
+    font-size: 32rpx;
+    color: #333;
+    margin-bottom: 30rpx;
+  }
+
+  .auth-btn {
+    width: 60%;
+    height: 80rpx;
+    line-height: 80rpx;
+    background: #07c160;
+    color: #fff;
+    border-radius: 40rpx;
+    font-size: 30rpx;
+    margin: 0 auto;
+  }
+
+  .logout-btn {
+    margin-top: 30rpx;
+  }
+
+  .logout-btn .btn {
+    background: #f5f5f5;
+    color: #666;
+    border-radius: 40rpx;
+    padding: 20rpx 60rpx;
+    font-size: 30rpx;
+    border: none;
+  }
+
+  .welcome {
+    font-size: 26rpx;
+    opacity: 0.9;
+  }
+
+  .login-btn {
+    background: rgba(255, 255, 255, 0.9);
+    color: #FF6B6B;
+    font-size: 28rpx;
+    padding: 20rpx 40rpx;
+    border-radius: 40rpx;
+    border: none;
+    font-weight: 500;
+  }
+
+  /* 订单概览样式 */
+  .order-overview {
+    background: #fff;
+    margin-bottom: 20rpx;
+    padding: 30rpx 0;
+  }
+
+  .overview-title {
+    font-size: 30rpx;
+    font-weight: 500;
+    padding: 0 30rpx;
+    margin-bottom: 30rpx;
+  }
+
+  .overview-list {
+    display: flex;
+    justify-content: space-around;
+  }
+
+  .overview-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .overview-icon {
+    width: 56rpx;
+    height: 56rpx;
+    margin-bottom: 12rpx;
+  }
+
+  .overview-item text {
+    font-size: 26rpx;
+    color: #333;
+  }
+
+  /* 功能列表样式 */
+  .function-list {
+    margin-bottom: 20rpx;
+  }
+
+  .function-group {
+    background: #fff;
+    margin-bottom: 20rpx;
+  }
+
+  .function-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30rpx;
+    border-bottom: 1rpx solid #f5f5f5;
+  }
+
+  .function-item:last-child {
+    border-bottom: none;
+  }
+
+  .function-title {
+    display: flex;
+    align-items: center;
+  }
+
+  .function-title text {
+    font-size: 28rpx;
+    color: #333;
+  }
+
+  .icon {
+    width: 40rpx;
+    height: 40rpx;
+    margin-right: 20rpx;
+  }
+
+  .arrow {
+    color: #ccc;
+    font-size: 28rpx;
+  }
+
+  .contact-btn {
+    width: 100%;
+    background: #fff;
+    font-weight: normal;
+    padding: 0 30rpx;
+    line-height: normal;
+    border-radius: 0;
+    text-align: left;
+  }
+
+  .contact-btn::after {
+    border: none;
+  }
+
+  /* 菜单列表 */
+  .menu-list {
+    background: #fff;
+    width: 100%;
+  }
+
+  /* 订单状态导航 */
+  .order-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30rpx 40rpx;
+    border-bottom: 1rpx solid #eee;
+  }
+
+  .order-nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1;
+  }
+
+  .order-nav-text {
+    font-size: 26rpx;
+    color: #666;
+    margin-top: 10rpx;
+  }
+
+  /* 菜单项 */
+  .menu-item {
+    display: flex;
+    align-items: center;
+    border-bottom: 1rpx solid #eee;
+    /* 保持原有的高度和间距 */
+    height: 90rpx;
+    padding-right: 40rpx;
+  }
+
+  .menu-item-text {
+    font-size: 28rpx;
+    color: #333;
+  }
+
+  /* 联系信息区域样式修改 - 不再固定定位 */
+  .contact-info {
+    padding: 30rpx;
+    background: #fff;
+    margin-top: 20rpx;
+  }
+
+  .contact-item {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 10rpx;
+  }
+
+  .contact-item:last-child {
+    margin-bottom: 0;
+  }
+
+  .contact-label {
+    font-size: 26rpx;
+    color: #666;
+  }
+
+  .contact-value {
+    font-size: 26rpx;
+    color: #333;
+  }
+
+  /* 底部导航样式优化 */
+  .bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 100rpx;
+    background: #fff;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-top: 1rpx solid #eee;
+    padding-bottom: env(safe-area-inset-bottom); /* 适配 iPhone X 等机型 */
+  }
+
+  .nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+    height: 100%;
+  }
+
+  .nav-icon {
+    width: 40rpx;
+    height: 40rpx;
+    margin-bottom: 6rpx;
+  }
+
+  .nav-text {
+    font-size: 24rpx;
+    color: #999;
+  }
+
+  .nav-item.active .nav-text {
+    color: #07c160;
+  }
+
+  /* 订单状态图标 */
+  .order-nav-icon {
+    width: 48rpx;
+    height: 48rpx;
+    margin-bottom: 8rpx;
+  }
+
+  /* 订单状态点击反馈 */
+  .nav-hover {
+    background: #f5f5f5;
+    border-radius: 20rpx;
+  }
+
+  /* 菜单点击反馈 */
+  .menu-hover {
+    background: #f5f5f5;
+  }
+
+  /* 菜单图标 */
+  .menu-icon { display: none; }
+
+  /* 电话可点击样式 */
+  .phone-link {
+    color: #07c160;
+    text-decoration: underline;
+    cursor: pointer;
+  }
+
+  /* 营业时间高亮 */
+  .business-highlight .contact-label,
+  .business-highlight .contact-value {
+    color: #ff9c35;
+    font-weight: bold;
+  }
+
+  /* 订单状态高亮优化 */
+  .order-nav-item:active .order-nav-text {
+    color: #07c160;
+  }
+
+  .menu-item-left {
+    justify-content: flex-start;
+    padding-left: 40rpx;
+  }

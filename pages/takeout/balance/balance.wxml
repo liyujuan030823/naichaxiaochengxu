@@ -1,0 +1,54 @@
+<view class="container">
+  <!-- 配送地址 -->
+  <view class="address-section">
+    <view class="section-title">配送地址</view>
+    <view class="address-content">
+      <view class="name-phone">
+        <text class="name">{{address.name}}</text>
+        <text class="phone">{{address.phone}}</text>
+      </view>
+      <view class="address-detail">{{address.detail}}</view>
+    </view>
+  </view>
+
+  <!-- 订单详情 -->
+  <view class="order-section">
+    <view class="section-title">订单详情</view>
+    <view class="product-list">
+      <view class="product-item" wx:for="{{cartList}}" wx:key="index">
+        <view class="product-info">
+          <text class="product-name">{{item.name}}</text>
+          <text class="product-spec">{{item.detail}}</text>
+        </view>
+        <view class="product-price">
+          <text class="quantity">x{{item.number}}</text>
+          <text class="price">¥{{item.sum}}</text>
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <!-- 配送费 -->
+  <view class="fee-section">
+    <view class="fee-item">
+      <text>商品金额</text>
+      <text>¥{{sumMonney}}</text>
+    </view>
+    <view class="fee-item">
+      <text>配送费</text>
+      <text>¥{{deliveryFee}}</text>
+    </view>
+    <view class="fee-item" wx:if="{{cutMonney > 0}}">
+      <text>满减优惠</text>
+      <text class="cut">-¥{{cutMonney}}</text>
+    </view>
+  </view>
+
+  <!-- 底部结算栏 -->
+  <view class="bottom-bar">
+    <view class="total-amount">
+      合计：<text class="amount">¥{{totalAmount}}</text>
+    </view>
+    <view class="submit-btn" bindtap="submitOrder">提交订单</view>
+  </view>
+</view> 

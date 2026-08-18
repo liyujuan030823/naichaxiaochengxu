@@ -1,0 +1,30 @@
+<!--index.wxml-->
+<view>
+  <!-- 顶部轮播图 -->
+  <view class="swiper-card">
+    <swiper indicator-dots="{{indicatorDots}}" autoplay="{{autoplay}}" interval="{{interval}}" duration="{{duration}}">
+      <block wx:for="{{imgUrls}}" wx:key="unique">
+        <swiper-item>
+          <image src="{{item}}" class="slide-image" />
+        </swiper-item>
+      </block>
+    </swiper>
+  </view>
+  <!-- 操作按钮 -->
+  <view class="button-card">
+    <view class="button-container">
+      <view class="self-pick-up-btn" bindtap="navigateToSelfPickUp">
+        <image src="/pages/images/mendianziqv.png" mode="widthFix"></image>
+        <text>门店自取</text>
+      </view>
+      <view class="take-out-btn" bindtap="navigateToTakeOut">
+        <image src="/pages/images/waimaidiandan.png" mode="widthFix"></image>
+        <text>外卖点单</text>
+      </view>
+    </view>
+  </view>
+  <!-- 中部广告 -->
+  <view class="ad-box ad-card">
+    <image src='/pages/images/2-1.jpg' class="image_ad"></image>
+  </view>
+</view>

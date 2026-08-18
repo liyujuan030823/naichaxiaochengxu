@@ -1,0 +1,20 @@
+/** 全局样式 **/
+page {
+    font-family: sans-serif;
+    background-color: #fffaf5;
+    height: 100%;
+  }
+  .btn {
+    background-color: #ff7f50;
+    color: white;
+    padding: 10rpx 20rpx;
+    border-radius: 10rpx;
+  }
+  
+  .container {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+  }
+  

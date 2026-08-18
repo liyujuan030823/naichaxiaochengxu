@@ -1,0 +1,54 @@
+<view class="container">
+  <!-- 用户信息区域 -->
+  <view class="user-info-box">
+    <image class="avatar-img" src="{{userInfo ? userInfo.avatarUrl : '/pages/images/default-avatar.png'}}"></image>
+    <text class="wx-user-text">{{userInfo ? userInfo.nickName : '微信用户'}}</text>
+    <button wx:if="{{!userInfo}}" class="auth-btn" open-type="getUserInfo" bindtap="getinfo" hover-class="btn-hover">微信授权登录</button>
+    <button wx:else class="auth-btn" bindtap="handleLogout" hover-class="btn-hover">退出登录</button>
+  </view>
+
+  <!-- 订单状态导航（概览） -->
+  <view class="menu-list">
+    <view class="order-nav">
+      <view class="order-nav-item" bindtap="goToOrders" data-type="0" hover-class="nav-hover">
+        <image class="order-nav-icon" src="/pages/images/icon-waitpay.png"></image>
+        <text class="order-nav-text">待付款</text>
+      </view>
+      <view class="order-nav-item" bindtap="goToOrders" data-type="1" hover-class="nav-hover">
+        <image class="order-nav-icon" src="/pages/images/icon-waitsend.png"></image>
+        <text class="order-nav-text">待配送</text>
+      </view>
+      <view class="order-nav-item" bindtap="goToOrders" data-type="2" hover-class="nav-hover">
+        <image class="order-nav-icon" src="/pages/images/icon-sending.png"></image>
+        <text class="order-nav-text">配送中</text>
+      </view>
+      <view class="order-nav-item" bindtap="goToOrders" data-type="3" hover-class="nav-hover">
+        <image class="order-nav-icon" src="/pages/images/icon-finish.png"></image>
+        <text class="order-nav-text">已完成</text>
+      </view>
+    </view>
+
+    <!-- 菜单列表 -->
+    <view class="menu-item menu-item-left" bindtap="goToAllOrders" hover-class="menu-hover">
+      <text class="menu-item-text">全部订单</text>
+    </view>
+    <view class="menu-item menu-item-left" bindtap="goToAddress" hover-class="menu-hover">
+      <text class="menu-item-text">收货地址</text>
+    </view>
+    <view class="menu-item menu-item-left" bindtap="callService" hover-class="menu-hover">
+      <text class="menu-item-text">联系客服</text>
+    </view>
+  </view>
+
+  <!-- 联系信息区域 -->
+  <view class="contact-info">
+    <view class="contact-item">
+      <text class="contact-label">客服电话：</text>
+      <text class="contact-value phone-link" bindtap="makePhoneCall">123-456-7890</text>
+    </view>
+    <view class="contact-item business-highlight">
+      <text class="contact-label">营业时间：</text>
+      <text class="contact-value">周一至周日 09:00-22:00</text>
+    </view>
+  </view>
+</view>
